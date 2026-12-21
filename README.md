@@ -176,7 +176,6 @@ scripts/                Sample generation and benchmark evaluation
 notebooks/              Demo and DnCNN training notebooks
 docs/                   Installation, user manual, technical notes,
                         datasets, model licences, deployment, report outline
-video/                  Urdu narration script and video builder
 outputs/evaluation_results.csv   Measured synthetic benchmark results
 ```
 
