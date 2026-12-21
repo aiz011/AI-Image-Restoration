@@ -1,0 +1,10 @@
+[server]
+headless = true
+maxUploadSize = 50
+
+[theme]
+primaryColor = "#0e7c86"
+base = "light"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/*.png
+outputs/*.json
+outputs/**/*.png
+!outputs/**/.gitkeep
+data/**/*.jpg
+data/**/*.png
+!data/**/.gitkeep
+# Model weights are downloaded from the official sources, not committed.
+models/**/*.pth
+.env
+*.mp4
+video/build/
+.pytest_cache/

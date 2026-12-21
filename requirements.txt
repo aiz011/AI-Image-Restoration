@@ -1,0 +1,17 @@
+# Hybrid AI-Based Image Restoration System
+# Python 3.10+ (3.11/3.12 recommended). CPU-only; no GPU required.
+# The extra index makes pip install the small CPU build of PyTorch
+# (important on Streamlit Community Cloud, where the default CUDA build
+# is several GB and can exceed build limits).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+streamlit>=1.36
+numpy>=1.26,<2.0
+opencv-python-headless>=4.9
+Pillow>=10.0
+scipy>=1.11
+scikit-image>=0.22
+matplotlib>=3.8
+plotly>=5.20
+flask>=3.0
+gunicorn>=22.0

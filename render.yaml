@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ai-image-restoration
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -w 1 --threads 4 --timeout 300 -b 0.0.0.0:$PORT flask_app:app
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.4
+      - key: AUTO_DOWNLOAD_MODELS
+        value: "1"

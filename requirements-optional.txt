@@ -1,0 +1,4 @@
+# Optional extras
+lpips>=0.1.4        # perceptual metric (downloads VGG weights on first use)
+pytest>=8.0         # running the test suite
+jupyter>=1.0        # notebooks

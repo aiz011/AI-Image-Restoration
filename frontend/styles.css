@@ -1,0 +1,21 @@
+/* Hybrid AI-Based Image Restoration System - dashboard styling */
+:root { --accent: #0e7c86; --accent-dark: #0a5c64; }
+.stApp { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+.hero {
+  background: linear-gradient(120deg, #0b2a4a 0%, #0e7c86 100%);
+  color: #ffffff; border-radius: 16px; padding: 1.6rem 1.8rem; margin-bottom: 1.2rem;
+}
+.hero h1 { color: #ffffff; margin: 0 0 .4rem 0; font-size: 1.9rem; }
+.hero p { color: #d7eef2; margin: 0; max-width: 62rem; }
+.task-card {
+  border: 1px solid rgba(128,128,128,.35); border-radius: 14px;
+  padding: 1rem 1.1rem; height: 100%;
+}
+.task-card h3 { margin-top: 0; color: var(--accent); }
+div[data-testid="stMetric"] {
+  border: 1px solid rgba(128,128,128,.3); border-radius: 12px; padding: .6rem .8rem;
+}
+.stButton > button[kind="primary"] { background: var(--accent); border-color: var(--accent-dark); }
+section[data-testid="stSidebar"] { border-right: 1px solid rgba(128,128,128,.25); }
+.small-note { font-size: .85rem; opacity: .8; }
